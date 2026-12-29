@@ -131,7 +131,7 @@ In **Threat Hunting → Findings**, filtering on `wazuh.agent.id: 002` (`Win11-E
 
 > **Technical Note on `LogonType 3` vs. `10`:** Because Network Level Authentication (`nla:True`) is enforced on Windows 11, invalid credentials are rejected at the `CredSSP`/`NtLmSsp` layer before an interactive Remote Desktop session is established. As a result, Windows logs these failed RDP attempts as **`LogonType 3` (Network)** rather than `LogonType 10` (RemoteInteractive).
 
-![Wazuh 5.0 Findings and Normalized 4625 Event Details](./screenshots/02-wazuh-4625-alerts.png)(./screenshots/02-wazuh-4625-alerts_2.png)
+![Wazuh 5.0 Findings and Normalized 4625 Event Details](./screenshots/02-wazuh-4625-alerts.png)
 ![Wazuh 5.0 Findings and Normalized 4625 Event Details](./screenshots/02-wazuh-4625-alerts_2.png)
 ---
 
